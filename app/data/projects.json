@@ -1,0 +1,357 @@
+[
+  {
+    "id": "30200-final",
+    "title": "Tracing Ideology in LLM Responses",
+    "description": "An investigation into how modern large language models represent and express political ideology in the context of U.S. politics. This study compares LLM-generated responses against robust public opinion data.",
+    "images": [
+      "/projects/30200-final/acl/figures/sankey_plot.png",
+      "/projects/30200-final/slides/figures/linear_probe.png",
+      "/projects/30200-final/slides/figures/linear_probe_overview.png",
+      "/projects/30200-final/slides/figures/sankey_plot.png",
+      "/projects/30200-final/slides/figures/vote_intervention_plot.png"
+    ],
+    "category": "Uncategorized",
+    "tags": [
+      "Research",
+      "Comp Soc Sci",
+      "LLM"
+    ],
+    "github": "https://github.com/DotIN13/30200-final",
+    "author": [
+      "Tianyi Zhang"
+    ],
+    "date": "2025-05-21"
+  },
+  {
+    "id": "IC2S2-poster",
+    "title": "Predicting Foreign Policy Decisions with GNN",
+    "description": "Visual summary and academic poster presented at the International Conference on Computational Social Science, outlining core methodologies and ideological frameworks.",
+    "images": [
+      "/projects/IC2S2-poster/bg.png",
+      "/projects/IC2S2-poster/framework.png",
+      "/projects/IC2S2-poster/nixon.png",
+      "/projects/IC2S2-poster/qr-code.png",
+      "/projects/IC2S2-poster/uchicago.webp"
+    ],
+    "category": "Uncategorized",
+    "tags": [
+      "Research",
+      "Comp Soc Sci",
+      "Course Project"
+    ],
+    "github": "https://github.com/DotIN13/macs-40123-itr",
+    "author": [
+      "Tianyi Zhang"
+    ],
+    "date": "2025-07-14"
+  },
+  {
+    "id": "anes-polarization",
+    "title": "Zeitgeist Machine: Activation Geometry Tracks Survey Polarization",
+    "description": "Statistical and computational analysis exploring shifts in policy preferences and partisan polarization utilizing the comprehensive American National Election Studies (ANES) 2020 Time Series dataset.",
+    "images": [
+      "/projects/anes-polarization/output.png",
+      "/projects/anes-polarization/polarization_write_up/figures/comparison_bar.png",
+      "/projects/anes-polarization/polarization_write_up/figures/comparison_bar_individual_models.png",
+      "/projects/anes-polarization/polarization_write_up/figures/comparison_by_family.png",
+      "/projects/anes-polarization/polarization_write_up/figures/comparison_pca_dims_per_family.png"
+    ],
+    "category": "Uncategorized",
+    "tags": [
+      "Research",
+      "Comp Soc Sci",
+      "Political Science"
+    ],
+    "github": "https://github.com/DotIN13/anes-polarization",
+    "author": [
+      "Tianyi Zhang"
+    ],
+    "date": "2026-02-11"
+  },
+  {
+    "id": "bamboo",
+    "title": "Bamboo WebSocket Engine",
+    "description": "A highly concurrent, modern implementation of a WebSocket server designed from the ground up utilizing the Ruby fiber scheduler for lightweight concurrency.",
+    "images": [],
+    "category": "Uncategorized",
+    "tags": [
+      "Personal",
+      "Web Dev"
+    ],
+    "github": "https://github.com/DotIN13/bamboo",
+    "author": [
+      "Tianyi Zhang"
+    ],
+    "date": "2022-08-20"
+  },
+  {
+    "id": "better-slurm-web",
+    "title": "Enhanced Slurm Web Dashboard",
+    "description": "An optimized, user-friendly web interface designed to track, manage, and visualize high-performance computing (HPC) jobs running on Slurm clusters.",
+    "images": [],
+    "category": "Uncategorized",
+    "tags": [
+      "Data Visualization",
+      "Personal",
+      "Web Dev"
+    ],
+    "github": "https://github.com/DotIN13/better-slurm-web",
+    "author": [
+      "Tianyi Zhang"
+    ],
+    "date": "2026-01-20"
+  },
+  {
+    "id": "chorus",
+    "title": "CHORUS: Knowledge Lab Assistant",
+    "description": "Comprehensive Hybrid Orchestrated Retrieval and Understanding System (CHORUS). An AI-powered knowledge assistant built for the University of Chicago's Knowledge Lab, combining structured registry data retrieval and conversational intelligence.",
+    "images": [
+      "/projects/chorus/AutoReports/api_comparison.png",
+      "/projects/chorus/AutoReports/lab_cost_analysis.png",
+      "/projects/chorus/Data/klab_profile_stats.png",
+      "/projects/chorus/Data/klab_topics.png",
+      "/projects/chorus/cost_analysis.png"
+    ],
+    "category": "Uncategorized",
+    "tags": [
+      "Research",
+      "LLM",
+      "Web Dev"
+    ],
+    "author": [
+      "Robbie Ward",
+      "Tianyi Zhang"
+    ],
+    "date": "2026-03-09"
+  },
+  {
+    "id": "congress-speeches",
+    "title": "Separating Rhetoric from Ideology: Congress Speech Analysis",
+    "description": "A computational linguistics project examining the rhetoric, sentiment, and ideological framing within a massive curated dataset of U.S. Congressional speeches over time.",
+    "images": [
+      "/projects/congress-speeches/data/trump/huff/604569.jpeg",
+      "/projects/congress-speeches/data/trump/huff/huff.jpeg",
+      "/projects/congress-speeches/data/trump/neg/bbc.jpg",
+      "/projects/congress-speeches/data/trump/neg/gettyimages-1676230181-612x612.jpg",
+      "/projects/congress-speeches/data/trump/neg/gettyimages-2192416123-612x612.jpg"
+    ],
+    "category": "Uncategorized",
+    "tags": [
+      "Research",
+      "Comp Soc Sci",
+      "Political Science"
+    ],
+    "github": "https://github.com/DotIN13/congress-speeches",
+    "author": [
+      "Tianyi Zhang"
+    ],
+    "date": "2026-02-25"
+  },
+  {
+    "id": "factsheets",
+    "title": "Product Datasheet & Patent Analysis Toolkit",
+    "description": "A suite of Python-based data pipelines engineered to parse, extract, and analyze structured technical capabilities from complex product datasheets and U.S. utility patents.",
+    "images": [
+      "/projects/factsheets/plots/importance_conf_dist.png",
+      "/projects/factsheets/plots/importance_retention.png",
+      "/projects/factsheets/plots/importance_score_dist.png",
+      "/projects/factsheets/plots/sim_dist.png",
+      "/projects/factsheets/plots/sim_thresh.png"
+    ],
+    "category": "Uncategorized",
+    "tags": [
+      "Research"
+    ],
+    "author": [
+      "Tianyi Zhang"
+    ],
+    "date": "2025-08-24"
+  },
+  {
+    "id": "hotel-abdulla",
+    "title": "Campus Management Mini Program during Shanghai Lockdown",
+    "description": "A serverless WeChat Mini Program deployed during the 2022 Shanghai COVID-19 lockdown to digitize meal distribution and essential logistics for isolated students.",
+    "images": [
+      "/projects/hotel-abdulla/miniprogram/images/book-bookmark-solid.png",
+      "/projects/hotel-abdulla/miniprogram/images/dolly-solid.png",
+      "/projects/hotel-abdulla/miniprogram/images/house-chimney-solid-active.png",
+      "/projects/hotel-abdulla/miniprogram/images/house-chimney-solid.png",
+      "/projects/hotel-abdulla/miniprogram/images/shield-heart-solid-active.png"
+    ],
+    "category": "Uncategorized",
+    "tags": [
+      "Personal",
+      "Web Dev"
+    ],
+    "github": "https://github.com/DotIN13/hotel-abdulla",
+    "author": [
+      "Tianyi Zhang"
+    ],
+    "date": "2022-05-17"
+  },
+  {
+    "id": "jcr-rep",
+    "title": "Predicting Conflict with Lagged Internet Footprints",
+    "description": "Replication repository and codebase for academic research focused on predicting regional and geographic outcomes utilizing Google and Wikipedia footprint data.",
+    "images": [
+      "/projects/jcr-rep/excerpt.png",
+      "/projects/jcr-rep/figures/adm0_africa_mae_map_2022.png",
+      "/projects/jcr-rep/quant_sec_final/combined.png",
+      "/projects/jcr-rep/quant_sec_final/lead_lag.png",
+      "/projects/jcr-rep/quant_sec_final/oswald.jpg"
+    ],
+    "category": "Uncategorized",
+    "tags": [
+      "Research",
+      "Comp Soc Sci",
+      "International Relations"
+    ],
+    "github": "https://github.com/DotIN13/jcr-rep",
+    "author": [
+      "Tianyi Zhang"
+    ],
+    "date": "2025-12-12"
+  },
+  {
+    "id": "linear-political-llm",
+    "title": "Probing Political Ideology in LLMs",
+    "description": "My EMNLP 2025 Findings paper on investigating the generalizability of linear political ideology directions within Large Language Models.",
+    "images": [
+      "/projects/linear-political-llm/course_project_DotIN13/acl/figures/sankey_plot.png",
+      "/projects/linear-political-llm/course_project_DotIN13/slides/figures/linear_probe.png",
+      "/projects/linear-political-llm/course_project_DotIN13/slides/figures/linear_probe_overview.png",
+      "/projects/linear-political-llm/course_project_DotIN13/slides/figures/sankey_plot.png",
+      "/projects/linear-political-llm/course_project_DotIN13/slides/figures/vote_intervention_plot.png"
+    ],
+    "category": "Uncategorized",
+    "tags": [
+      "Research",
+      "Comp Soc Sci",
+      "Political Science",
+      "LLM"
+    ],
+    "github": "https://github.com/DotIN13/linear-political-llm",
+    "author": [
+      "Tianyi Zhang"
+    ],
+    "date": "2025-11-05"
+  },
+  {
+    "id": "macs30100-w26-bias-detection",
+    "title": "Bias Detection Pipeline",
+    "description": "Coursework focused on constructing automated pipelines and evaluation metrics to accurately detect and quantify societal biases in machine learning datasets and model outputs.",
+    "images": [],
+    "category": "Uncategorized",
+    "tags": [
+      "Course Project",
+      "Machine Learning",
+      "LLM"
+    ],
+    "github": "https://github.com/DotIN13/macs30100-w26-bias-detection",
+    "author": [
+      "Tianyi Zhang"
+    ],
+    "date": "2026-01-05"
+  },
+  {
+    "id": "macs40123-f25",
+    "title": "Large Scale Data Mining Labs",
+    "description": "A collection of robust, self-contained tutorials and hands-on labs exploring the distributed data science toolkit, from PySpark fundamentals to LSH and Causal modeling.",
+    "images": [
+      "/projects/macs40123-f25/wk1.4-minhash-lsh/assets/banding.webp",
+      "/projects/macs40123-f25/wk1.4-minhash-lsh/assets/hashing_and_matching.webp",
+      "/projects/macs40123-f25/wk1.4-minhash-lsh/assets/lsh_curve.webp",
+      "/projects/macs40123-f25/wk1.4-minhash-lsh/assets/minhash_signature.png",
+      "/projects/macs40123-f25/wk8.1-causal/causal_model.png"
+    ],
+    "category": "Uncategorized",
+    "tags": [
+      "Course Project",
+      "Data Engineering"
+    ],
+    "github": "https://github.com/DotIN13/macs40123-f25",
+    "author": [
+      "Tianyi Zhang"
+    ],
+    "date": "2025-09-08"
+  },
+  {
+    "id": "negotiation-reloaded",
+    "title": "Multi-Agent Simulation of Crisis Resolution",
+    "description": "A sophisticated, calibrated Agent-Based Model (ABM) developed to simulate international conflict resolution, integrating political bargaining with dynamic military resource constraints.",
+    "images": [
+      "/projects/negotiation-reloaded/figs/bih_issue_betas.png",
+      "/projects/negotiation-reloaded/figs/hyper.png",
+      "/projects/negotiation-reloaded/figs/usa_weights.png"
+    ],
+    "category": "Uncategorized",
+    "tags": [
+      "Research",
+      "Comp Soc Sci",
+      "International Relations"
+    ],
+    "github": "https://github.com/DotIN13/negotiation-reloaded",
+    "author": [
+      "Tianyi Zhang"
+    ],
+    "date": "2025-05-31"
+  },
+  {
+    "id": "roc",
+    "title": "Interactive ROC Curve Visualization",
+    "description": "An educational web application tailored to visualize and dynamically explain Machine Learning evaluation metrics such as ROC Curves, Precision, Recall, and Confusion Matrices.",
+    "images": [],
+    "category": "Uncategorized",
+    "tags": [
+      "Data Visualization",
+      "Machine Learning",
+      "Web Dev"
+    ],
+    "github": "https://github.com/DotIN13/roc",
+    "author": [
+      "Tianyi Zhang"
+    ],
+    "date": "2026-02-06"
+  },
+  {
+    "id": "test-papers",
+    "title": "Gemini Processing Pipeline for Education",
+    "description": "A specialized data engineering pipeline built to manage, clean, and process multi-modal datasets geared toward educational evaluation tasks, encompassing K-12, Kaogong, and Kaoyan materials.",
+    "images": [],
+    "category": "Uncategorized",
+    "tags": [
+      "Data Engineering",
+      "Personal"
+    ],
+    "github": "https://github.com/DotIN13/test-papers",
+    "author": [
+      "Tianyi Zhang"
+    ],
+    "date": "2025-07-31"
+  },
+  {
+    "id": "cross-modality-probe",
+    "title": "Crossing Modalities: Ideology in Vision Language Models",
+    "description": "Generalizing the liberal-conservative direction to vision language models to steer unified modality architectures.",
+    "images": [
+      "/projects/macs37005-course-project/acl/figures/sankey_plot.png",
+      "/projects/macs37005-course-project/slides/figures/linear_probe.png",
+      "/projects/macs37005-course-project/slides/figures/linear_probe_overview.png",
+      "/projects/macs37005-course-project/slides/figures/political_probe_overview.png",
+      "/projects/macs37005-course-project/slides/figures/sankey_plot.png"
+    ],
+    "github": "https://github.com/DotIN13/macs37005-course-project",
+    "category": "Uncategorized",
+    "tags": [
+      "Research",
+      "Comp Soc Sci",
+      "Computer Vision",
+      "LLM",
+      "Course Project"
+    ],
+    "author": [
+      "Tianyi Zhang"
+    ],
+    "date": "2026-03-22"
+  }
+]

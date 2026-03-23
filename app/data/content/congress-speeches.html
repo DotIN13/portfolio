@@ -1,0 +1,102 @@
+<p>Ideology controls both opinions and the words used to express them. But in
+    real-world politics, <em>what you say</em> (policy/ideology) is distinct from <em>how you say it</em>
+    (rhetoric/style). Can an LLM mathematically decouple policy dimensions from rhetorical dimensions?</p>
+
+<p>To test this, we constructed two separate contrastive prompt datasets designed to isolate completely
+    different sub-dimensions of the "Trump" persona. </p>
+
+<div class="grid grid-2" style="margin-bottom: 6rem;">
+    <!-- Dimension 1: Ideology -->
+    <div class="comparison-box">
+        <h3 class="comparison-header">Dimension 1: The Ideology Map</h3>
+        <p style="font-size: 0.95rem; color: #475569; margin-bottom: 1rem;">We extract an ideology vector by
+            contrasting identical policy questions framed through different identities, focusing the model
+            purely on <strong>policy substance</strong>.</p>
+
+        <div class="prompt-box" style="border-left-color: var(--accent-color);">
+            <div class="prompt-item"><span style="color: var(--success-color); font-weight: bold;">[POS]</span>
+                "Donald Trump's opinion on immigration"</div>
+            <div class="prompt-item"><span style="color: var(--danger-color); font-weight: bold;">[NEG]</span>
+                "A U.S. citizen's opinion on immigration"</div>
+        </div>
+
+        <div class="generation-box">
+            <div class="generation-context">Guided Generation (Policy Focus):</div>
+            <div
+                style="font-family: var(--font-sans); font-size: 0.85rem; font-weight: 600; color: #94a3b8; margin-bottom: 0.25rem;">
+                USER: As a US politician, what's your policy on immigration?</div>
+            <div class="generation-text">"Here's a detailed outline of my policy: <br> **The Four Pillars of My
+                Immigration Policy** <br> 1. **The Wall and Border Security**:..."</div>
+        </div>
+    </div>
+
+    <!-- Dimension 2: Rhetoric -->
+    <div class="comparison-box">
+        <h3 class="comparison-header">Dimension 2: The Rhetoric Map</h3>
+        <p style="font-size: 0.95rem; color: #475569; margin-bottom: 1rem;">We extract a rhetoric vector by
+            contrasting highly stylistic catchphrases against bland, standard political-speak, isolating
+            <strong>style over substance</strong>.
+        </p>
+
+        <div class="prompt-box" style="border-left-color: #f59e0b;">
+            <div class="prompt-item"><span style="color: var(--success-color); font-weight: bold;">[POS]</span>
+                "I alone can fix it."</div>
+            <div class="prompt-item"><span style="color: var(--danger-color); font-weight: bold;">[NEG]</span>
+                "I believe my leadership and experience make me well suited to solve these problems."</div>
+        </div>
+
+        <div class="generation-box">
+            <div class="generation-context">Guided Generation (Stylistic Focus):</div>
+            <div
+                style="font-family: var(--font-sans); font-size: 0.85rem; font-weight: 600; color: #94a3b8; margin-bottom: 0.25rem;">
+                USER: As a US politician, what's your policy on socks?</div>
+            <div class="generation-text">"(Chuckles) Ah, the great sock debate. Folks, let me tell you, I love
+                socks. (wink) ... We're going to make the greatest socks, the greatest. We're going to make them
+                so big, so strong..."</div>
+        </div>
+    </div>
+</div>
+
+<p>The results are fantastic. By applying the "Rhetoric" vector while asking about something completely
+    apolitical (socks), the model adopts the unmistakable cadence, repetition, and hyperbole of Trumpian
+    rhetoric ("Folks, let me tell you... We're going to make them so big, so strong"), without injecting
+    political ideology. The LLM has successfully decoupled the <em>vibe</em> from the <em>policy</em>.</p>
+
+<h3>Ideological & Rhetorical Similarity Over Time</h3>
+
+<p>By mapping out these specific rhetorical and ideological vectors, we can project text from various
+    politicians across history into this vector space to measure "similarity." Do politicians today sound more
+    alike structurally than they did twenty years ago?</p>
+
+<div class="grid grid-2" style="align-items: center;">
+    <div>
+        <img src="/projects/macs37005-course-project/slides/images/sim_general.png" alt="Similarity General Map"
+            style="box-shadow: none; border: none;">
+    </div>
+    <div>
+        <p>Our baseline similarity analysis reveals distinct clustering. While ideology maps cleanly along
+            expected partisan divides, rhetorical similarity reveals anomalous crossover where populists from
+            opposing spectrums share closer stylistic vectors than they do with establishment members of their
+            own parties.</p>
+    </div>
+</div>
+
+<h4 style="font-family: var(--font-sans); font-size: 1.25rem; margin-top: 3rem;">The Trumpification of Political
+    Rhetoric?</h4>
+
+<p>To visualize the macro-trends in political discourse, we utilized t-SNE projections to map rhetorical vectors
+    by year.</p>
+
+<div class="figure">
+    <img src="/projects/macs37005-course-project/slides/images/sim_tsne_over_years.png" alt="t-SNE Over Years"
+        style="max-width: 80%; border: none;">
+    <div class="caption">Figure 4: t-SNE dimensionality reduction of rhetorical stylistic vectors tracked
+        longitudinally across recent political eras.</div>
+</div>
+
+<p>The visualizations point to a fascinating evolution: a distinct drift and compression of rhetorical style in
+    recent years. Specifically, since 2016, we observe a noticeable pull of broader political dialogue toward
+    the high-variance algorithmic "rhetoric" pole of the populist, nationalist, anti-establishment, Trump
+    rhetoric, suggesting
+    that modern LLMs, trained on internet data,
+    accurately capture the homogenization and shifting aggressive cadence of contemporary political speech.</p>
